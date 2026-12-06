@@ -1,6 +1,6 @@
 # MegaLens for Cursor
 
-Independent multi-model code review inside Cursor, running on **your own GitHub Actions runner** (Windows, macOS, Linux). Review your current branch or pull request, view the latest review result, and copy a ready-to-paste fix prompt for any finding.
+Independent AI code review inside Cursor, running on **your own GitHub Actions runner** (Windows, macOS, Linux). Review your current branch or pull request, view the latest review result, and copy a ready-to-paste fix prompt for any finding.
 
 ## Privacy
 

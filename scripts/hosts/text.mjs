@@ -119,7 +119,7 @@ When the user explicitly asks for a MegaLens review (for example "review my chan
 ${mcpToolSteps('the user may name a range', { ...opts, mode })}`;
 
 export const opencodeCommand = (mode = 'local', opts = {}) => `---
-description: Review your current change with MegaLens (multi-model code review)
+description: Review your current change with MegaLens
 ---
 ${GUARD}
 
