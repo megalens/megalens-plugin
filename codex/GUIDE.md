@@ -1,6 +1,6 @@
 # MegaLens for Codex (CLI + Desktop App)
 
-Independent multi-company code review inside **Codex CLI** and the **Codex desktop app** (ChatGPT desktop app). One command starts the review, waits up to 20 minutes while it runs, and shows findings inline.
+Independent AI code review inside **Codex CLI** and the **Codex desktop app** (ChatGPT desktop app). One command starts the review, waits up to 20 minutes while it runs, and shows findings inline.
 
 ## Install from this checkout
 

@@ -1,7 +1,7 @@
 {
   "name": "megalens",
   "version": "0.2.0",
-  "description": "Independent multi-company code review for Codex CLI and the Codex desktop app. One command starts the review, waits up to 20 minutes, and shows findings inline.",
+  "description": "Independent AI code review for Codex CLI and the Codex desktop app. One command starts the review, waits up to 20 minutes, and shows findings inline.",
   "author": {
     "name": "MegaLens",
     "url": "https://megalens.ai"
